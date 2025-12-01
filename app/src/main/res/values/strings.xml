@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">LeshukovDU_01_02</string>
+    <string name="calculator">Геометрические фигуры</string>
+    <string name="hint1">Введите логин</string>
+    <string name="hint2">Введите пароль</string>
+    <string name="reg">Начать</string>
+    <string name="choose2">Выберите фигуру</string>
+    <string name="input">Введите данные для расчета</string>
+    <string name="vipoln">Выполнить расчет</string>
+    <string name="rez">Результат вычисления</string>
+    <string name="name">Название выбранной фигуры</string>
+    <string name="rez2">РЕЗУЛЬТАТ</string>
+</resources>

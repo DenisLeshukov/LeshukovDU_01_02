@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    >
+
+    <TextView
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:text="@string/calculator"
+        android:layout_marginTop="70sp"
+        android:layout_marginLeft="39sp"
+        android:textSize="24sp"
+        android:textColor="@color/white"
+        android:layout_centerHorizontal="true"
+        android:textStyle="bold"
+        />
+    <ImageView
+        android:layout_width="253dp"
+        android:layout_height="253dp"
+        android:src="@drawable/figure1"
+        android:layout_marginTop="170dp"
+        android:layout_marginLeft="53dp"
+        android:layout_centerHorizontal="true"
+        />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+
+        android:layout_width="330dp"
+        android:layout_height="50dp"
+        android:background="@drawable/button"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="520dp"
+        android:text="@string/reg"
+        android:textColor="@color/white"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:onClick="goSecond"
+
+        android:textAllCaps="false"
+        />
+
+
+</RelativeLayout>
